@@ -4,10 +4,11 @@ import os
 
 ENTRY = (
     "BTC $49,121 at 21:00 WIB (14:00 UTC) 5 Dec 2026. "
-    "At $52,238, below $52,860 realized price, $57,748 neckline broke "
-    "3 Dec via NSA/CISA quantum warnings, $2.64B liquidations, 133k BTC "
-    "inflows. Bounces cap $53,244; break $50,903, open $49,121 Aug 2024 "
-    "low. Wrong if $53,244 reclaims."
+    "Dec 3 close 51,956 < 52,860 realized; 57,748 base broke: "
+    "57,748-9,500=48,248, Aug24 low 49,121 above it. "
+    "Bounce highs 54,382, 53,244; 133k BTC to exchanges Dec 3. "
+    "Thin Sat, no ETF bid: 50,990 retest breaks. "
+    "Wrong on close >54,382."
 )
 
 
